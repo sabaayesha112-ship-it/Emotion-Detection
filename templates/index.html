@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Emotion Detection</title>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <link rel="stylesheet" href="{{ url_for('static', filename='index.css') }}">
+</head>
+<body>
+
+<div class="container">
+
+    <h1>Emotion Detection using Face & Speech</h1>
+
+    <div class="dashboard">
+
+        <section class="card camera-card">
+            <h2>📷 Live Camera</h2>
+
+            <img src="{{ url_for('video_feed') }}">
+
+            <button onclick="detectFace()">
+                Detect Face
+            </button>
+        </section>
+
+        <div class="right-panel">
+
+            <section class="card result-card">
+
+                <h2>Face Result</h2>
+
+                <div id="face" class="result">
+                    Waiting for detection...
+                </div>
+
+            </section>
+
+            <section class="card upload-card">
+
+                <h2>Upload Face Image</h2>
+
+                <input type="file"
+                id="imageInput"
+                accept="image/*">
+
+                <button onclick="uploadImage()">
+                    Upload Image
+                </button>
+
+            </section>
+
+        </div>
+
+    </div>
+
+
+    <section class="card bottom-card">
+
+        <div class="voice-box">
+
+            <button onclick="recordVoice()">
+                🎤 Record Voice
+            </button>
+
+        </div>
+
+        <div class="voice-box">
+
+    <h3>Upload Voice</h3>
+
+    <label for="audioInput" class="upload-label">
+        📂 Choose Audio (.wav)
+    </label>
+
+    <input
+        type="file"
+        id="audioInput"
+        accept=".wav"
+        hidden>
+
+    <button onclick="uploadAudio()">
+        Upload Voice
+    </button>
+
+</div>
+
+        <div class="voice-box">
+
+            <h3>Voice Result</h3>
+
+            <div id="speech" class="result">
+                Waiting...
+            </div>
+
+        </div>
+
+    </section>
+
+</div>
+
+<script src="{{ url_for('static', filename='script.js') }}"></script>
+
+</body>
+</html>

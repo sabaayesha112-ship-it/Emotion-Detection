@@ -1,0 +1,10 @@
+flask
+opencv-python
+numpy
+tensorflow
+keras
+librosa
+sounddevice
+scipy
+soundfile
+scikit-learn

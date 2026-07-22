@@ -1,0 +1,6 @@
+venv/
+__Pycache__/
+uploads/
+models/*.h5
+*.pyc
+.Ds_Store
