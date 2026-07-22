@@ -1,5 +1,19 @@
 
 # Emotion Detection using Face & Speech 
+Detecting a person’s emotion using their face and their voice using Artificial Intelligence.
+The system:
+* Uses webcam to capture face
+* Uses microphone to record voice
+* Uses Deep Learning models
+* Predicts emotion like:
+  1 Happy
+  2 Sad
+  3 Angry
+  4 Neutral
+  5 Fear
+  6 Surprise
+  7 Disgust
+
 
 ## Prerequisites
 - Python 3.9+
