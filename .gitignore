@@ -2,5 +2,6 @@ venv/
 __Pycache__/
 uploads/
 models/*.h5
+data/
 *.pyc
 .Ds_Store
